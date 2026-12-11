@@ -1,42 +1,40 @@
-# !Ikon Cakata Cakata: Catat Kosa Kata
+<p align="center">
+  <img src="src/icon.png" alt="Ikon Cakata" width="120">
+</p>
 
-Catat kosa katamu, hafalkan di satu tempat. Tidak perlu lagi menulis di sheet lalu bolak-balik membukanya. Simpan, tandai, dengarkan, dan latih semua kata barumu di Cakata.
+<h1 align="center">Cakata: Catat Kosa Kata</h1>
+
+<p align="center">
+  Catat kosa katamu, hafalkan di satu tempat. Tidak perlu lagi menulis di sheet lalu bolak-balik membukanya. Simpan, tandai, dengarkan, dan latih semua kata barumu di Cakata.
+</p>
 
 ## Apa itu Cakata?
 
 Cakata adalah singkatan dari **Catat Kosa Kata**. Aplikasi ini membantu kamu belajar bahasa: catat kata beserta artinya, kelompokkan dalam folder, lalu latih lewat kartu flash dan shadowing.
 
-
 ## Fitur untuk belajar lebih mudah
 
 Dari mencatat sampai menguji ingatan.
 
-- 📁 **Folder kategori**
-  Kelompokkan kata, misalnya Vocabulary, Chunk, atau Idiom. Folder bisa disematkan dan diurutkan.
-- ⭐ **Tandai kata**
-  Beri bintang 1, 2, atau 3 sebagai penanda, lalu saring saat latihan.
-- 🗂️ **Kartu flash**
-  Pilih sisi depan Inggris atau arti, tentukan jumlah kartu, dan acak urutannya.
-- 🔊 **Shadowing dengan suara**
-  Kata dibacakan Text-to-Speech atau audio MP3/WAV milikmu.
-- 🎛️ **Atur pemutaran**
-  Jeda, pengulangan, nada suara, putar acak, dan timer mati otomatis.
-- 🙈 **Sembunyikan arti**
-  Tebak dulu artinya, ketuk kalau ingin melihat.
-- 🔍 **Pencarian cepat**
-  Temukan kata yang pernah kamu catat dalam sekejap.
-- 📤 **Impor dan ekspor**
-  Cadangkan atau pindahkan data lewat Excel dan JSON.
-- 🌙 **Tema fleksibel**
-  Mode terang, gelap, atau mengikuti sistem.
+- 📁 **Folder kategori**: Kelompokkan kata, misalnya Vocabulary, Chunk, atau Idiom. Folder bisa disematkan dan diurutkan.
+- ⭐ **Tandai kata**: Beri bintang 1, 2, atau 3 sebagai penanda, lalu saring saat latihan.
+- 🗂️ **Kartu flash**: Pilih sisi depan Inggris atau arti, tentukan jumlah kartu, dan acak urutannya.
+- 🔊 **Shadowing dengan suara**: Kata dibacakan Text-to-Speech atau audio MP3/WAV milikmu.
+- 🎛️ **Atur pemutaran**: Jeda, pengulangan, nada suara, putar acak, dan timer mati otomatis.
+- 🙈 **Sembunyikan arti**: Tebak dulu artinya, ketuk kalau ingin melihat.
+- 🔍 **Pencarian cepat**: Temukan kata yang pernah kamu catat dalam sekejap.
+- 📤 **Impor dan ekspor**: Cadangkan atau pindahkan data lewat Excel dan JSON.
+- 🌙 **Tema fleksibel**: Mode terang, gelap, atau mengikuti sistem.
 
 ## Tampilan aplikasi
 
-!Tampilan Aplikasi 1
-!Tampilan Aplikasi 2
-!Tampilan Aplikasi 3
-!Tampilan Aplikasi 4
-!Tampilan Aplikasi 5
+<p align="center">
+  <img src="src/screenshot-1.png" alt="Tampilan Aplikasi 1" width="180">
+  <img src="src/screenshot-2.png" alt="Tampilan Aplikasi 2" width="180">
+  <img src="src/screenshot-3.png" alt="Tampilan Aplikasi 3" width="180">
+  <img src="src/screenshot-4.png" alt="Tampilan Aplikasi 4" width="180">
+  <img src="src/screenshot-5.png" alt="Tampilan Aplikasi 5" width="180">
+</p>
 
 ## Siap menambah kosa kata?
 
@@ -52,4 +50,4 @@ Kunjungi **[Website](https://app.otwbisainggris.my.id/cakata)** untuk mulai meng
 
 ---
 
-*© 2026 OTW Bisa Inggris™ All Rights Reserved.*
+<p align="center"><em>© 2026 OTW Bisa Inggris™ All Rights Reserved.</em></p>

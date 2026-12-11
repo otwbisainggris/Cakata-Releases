@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="src/icon.png" alt="Ikon Cakata" width="120">
+  <img src="https://raw.githubusercontent.com/otwbisainggris/Cakata-Releases/main/src/icon.png" alt="Ikon Cakata" width="120">
 </p>
 
 <h1 align="center">Cakata: Catat Kosa Kata</h1>
@@ -29,11 +29,11 @@ Dari mencatat sampai menguji ingatan.
 ## Tampilan aplikasi
 
 <p align="center">
-  <img src="src/screenshot-1.png" alt="Tampilan Aplikasi 1" width="180">
-  <img src="src/screenshot-2.png" alt="Tampilan Aplikasi 2" width="180">
-  <img src="src/screenshot-3.png" alt="Tampilan Aplikasi 3" width="180">
-  <img src="src/screenshot-4.png" alt="Tampilan Aplikasi 4" width="180">
-  <img src="src/screenshot-5.png" alt="Tampilan Aplikasi 5" width="180">
+  <img src="https://raw.githubusercontent.com/otwbisainggris/Cakata-Releases/main/src/1.jpg" alt="Tampilan Aplikasi 1" width="180">
+  <img src="https://raw.githubusercontent.com/otwbisainggris/Cakata-Releases/main/src/2.jpg" alt="Tampilan Aplikasi 2" width="180">
+  <img src="https://raw.githubusercontent.com/otwbisainggris/Cakata-Releases/main/src/3.jpg" alt="Tampilan Aplikasi 3" width="180">
+  <img src="https://raw.githubusercontent.com/otwbisainggris/Cakata-Releases/main/src/4.jpg" alt="Tampilan Aplikasi 4" width="180">
+  <img src="https://raw.githubusercontent.com/otwbisainggris/Cakata-Releases/main/src/5.jpg" alt="Tampilan Aplikasi 5" width="180">
 </p>
 
 ## Siap menambah kosa kata?
